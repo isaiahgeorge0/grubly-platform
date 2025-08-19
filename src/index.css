@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    margin: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+      monospace;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-green text-white font-heading py-2 px-4 rounded-lg hover:bg-green-700 transition-colors duration-200;
+  }
+
+  .btn-secondary {
+    @apply bg-soft-grey text-charcoal font-body py-2 px-4 rounded-lg hover:bg-gray-200 transition-colors duration-200;
+  }
+
+  .btn-accent {
+    @apply bg-accent-green text-white font-heading py-2 px-4 rounded-lg hover:bg-green-500 transition-colors duration-200;
+  }
+
+  .text-heading {
+    @apply font-heading text-2xl font-semibold;
+  }
+
+  .text-heading-lg {
+    @apply font-heading text-3xl font-bold;
+  }
+
+  .text-heading-md {
+    @apply font-heading text-xl font-semibold;
+  }
+
+  .text-body {
+    @apply font-body text-base leading-relaxed;
+  }
+
+  .text-body-sm {
+    @apply font-body text-sm leading-relaxed;
+  }
+
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6;
+  }
+
+  .card-dark {
+    @apply bg-charcoal text-white rounded-lg shadow-sm border border-gray-700 p-6;
+  }
+
+  .input-field {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary-green focus:border-transparent font-body;
+  }
+
+  .nav-link {
+    @apply font-body text-gray-600 hover:text-primary-green transition-colors duration-200;
+  }
+
+  .nav-link-active {
+    @apply font-body text-primary-green font-medium;
+  }
+}
